@@ -1,0 +1,6 @@
+{
+  "name": "LaneSpec",
+  "description": "Bowling lane oil pattern scanner, interactive lane-play visualizer, and custom ball motion advisor calibrated to your rev rate, ball speed, and bowling style.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
